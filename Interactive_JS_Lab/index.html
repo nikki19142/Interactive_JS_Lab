@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Interactive_JS_Lab</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer></script>
+    </head>
+    <body>
+        <header class="header">
+            <h4>JS Lab</h4>
+            <nav class="header_nav">
+                
+                <a href="#home">Home</a>
+                <a href="#variablesAndScope">Variables & Scope</a>
+                <a href="#functions">Functions</a>
+                <a href="#events">Events</a>
+                <a href="#triggers">Event Triggers</a>
+                <a href="#popups">Popup Boxes</a>
+                <a href="#food-menu">Food Menu</a>
+            </nav>
+        </header>
+        
+        <section id="home" class="home">
+            <h1>Welcome to Interactive JS Lab!</h1>
+            <p>In this lab, you will learn about the basics of JavaScript programming, including variables, functions, events, and more. Use the navigation links above to explore different sections of the lab.</p>
+            <button onclick="getStarted()">Get Started</button>
+            <p id="homeButton"></p>
+        </section>
+        <section id="variablesAndScope">
+            <h2>Variables & Scope</h2>
+            <h4>Types of Variable Declaration</h4>
+            <p>Variables are used to store data in JavaScript. They can be declared using the var, let, or const keywords. The scope of a variable determines where it can be accessed in the code.</p>
+            <h4>var</h4>
+            <p>The var keyword is used to declare a variable with function scope.</p>
+            <h4>let</h4>
+            <p>The let keyword is used to declare a variable with block scope.</p>
+            <h4>const</h4>
+            <p>The const keyword is used to declare a variable that cannot be reassigned.</p>  
+            <div class="card">         
+<pre>
+var name = 'John';
+let age = 30;
+const gstRate = 5;
+</pre>
+            </div>
+            <button onclick="variableDeclaration()">Output</button>
+            <p id="variableDeclaration"></p>
+            <h4>Types of Scope</h4>
+            <p>Scope determines the accessibility of variables in different parts of the code. There are three types of scope in JavaScript: global scope, function scope, and block scope.</p>
+            <h4>Global Scope</h4>
+            <p>Variables declared outside of any function or block have global scope and can be accessed from anywhere in the code.</p>
+            <div class="card">
+<pre>
+var globalVariable = "I am a global variable and can be accessed from anywhere in the code.";
+function exampleFunction() {
+    console.log(globalVariable); // Accessible here
+}
+</pre>
+            </div>
+            <button onclick="globalVariableDeclaration()">Output</button>
+            <p id="globalVariableOutput"></p>
+            <h4>Function Scope</h4>
+            <p>Variables declared within a function have function scope and can only be accessed from within that function.</p>
+            <div class="card">
+<pre>
+function exampleFunction() {
+    var functionVariable = "I am a function variable";
+    console.log(functionVariable); // Accessible here
+}
+console.log(functionVariable); // Not accessible here
+</pre>
+            </div>
+            <button>Output</button>
+            <h4>Block Scope</h4>
+            <p>Variables declared with let or const have block scope and can only be accessed from within the block they were declared in.</p>
+            <div class="card">
+<pre>
+if (true) {
+    let blockVariable = "I am a block variable";
+    console.log(blockVariable); // Accessible here
+}
+console.log(blockVariable); // Not accessible here
+</pre>
+            </div>
+            <button>Output</button>
+            <h4>Lexical Scope</h4>
+            <p>Lexical scope refers to the ability of a function to access variables from its parent function's scope.</p>
+            <div class="card">
+<pre>
+function outerFunction() {
+    let outerVariable = "I am an outer variable";
+    function innerFunction() {
+        console.log(outerVariable); // Accessible here
+    }
+    innerFunction();
+}
+</pre>
+            </div>
+            <button onclick="showOutput()">Output</button>
+            <p id="result"></p>
+        </section>
+        <section id="functions">
+            <h2>Functions</h2>
+        </section>
+        <section id="events">
+            <h2>Events</h2>
+        </section>
+        <section id="triggers">
+            <h2>Event Triggers</h2>
+        </section>
+        <section id="popups">
+            <h2>Popup Boxes</h2>
+        </section>
+        <section id="food-menu">
+            <h2>Food Menu</h2>
+        </section> 
+    </body>
+</html>
